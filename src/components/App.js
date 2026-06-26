@@ -6,7 +6,7 @@ function App() {
   const [items, setItems] = useState(itemData);
   const [isDarkMode, setIsDarkMode] = useState(false);
 
-  function handleDarkModeClick() {
+  const () handleDarkModeClick() {
     setIsDarkMode((isDarkMode) => !isDarkMode);
   }
 
